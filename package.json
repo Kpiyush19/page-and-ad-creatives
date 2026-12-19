@@ -1,0 +1,25 @@
+{
+  "name": "page-and-ad-creatives",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One prompt in, an on-brand Tailwind landing page and matching ad creatives out.",
+  "type": "module",
+  "bin": {
+    "pages": "bin/pages.js"
+  },
+  "scripts": {
+    "pages": "node bin/pages.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "2.1.352",
+    "@tailwindcss/cli": "4.3.5",
+    "lucide-static": "1.94.0",
+    "playwright-core": "1.66.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "^1.3.0"
+  }
+}
